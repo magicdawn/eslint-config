@@ -117,6 +117,7 @@ export const mgCustomRules = {
     'unicorn/no-negated-condition': 'off',
     'unicorn/prefer-default-parameters': 'off',
     'unicorn/prefer-minimal-ternary': 'off',
+    'unicorn/no-lonely-if': 'off',
     // #endregion
 
     // #region Baseline: 2023 newly available
@@ -127,6 +128,7 @@ export const mgCustomRules = {
 
   disableMorePrefer: {
     'prefer-template': 'off',
+    'e18e/prefer-static-regex': 'off', // the plugin don't know which is static
   },
 
   tseslint: {
