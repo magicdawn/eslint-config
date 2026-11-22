@@ -118,6 +118,7 @@ export const mgCustomRules = {
     'unicorn/prefer-default-parameters': 'off',
     'unicorn/prefer-minimal-ternary': 'off',
     'unicorn/no-lonely-if': 'off',
+    'unicorn/text-encoding-identifier-case': 'off', // utf8 vs utf-8 都比较常用, so whatever
     // #endregion
 
     // #region Baseline: 2023 newly available
