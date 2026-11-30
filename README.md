@@ -9,13 +9,19 @@
 ## Install
 
 ```sh
-$ pnpm add -D @magicdawn/eslint-config
+pnpm add -D @magicdawn/eslint-config
 ```
 
 ### use github repo `dist` branch
 
 ```sh
-$ pnpm add -D github:magicdawn/eslint-config#dist
+pnpm add -D github:magicdawn/eslint-config#dist
+```
+
+update with
+
+```sh
+pnpm update @magicdawn/eslint-config
 ```
 
 ## Usage
