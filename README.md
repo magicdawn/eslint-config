@@ -21,7 +21,7 @@ pnpm add -D github:magicdawn/eslint-config#dist
 update with
 
 ```sh
-pnpm update @magicdawn/eslint-config
+pnpm up @magicdawn/eslint-config
 ```
 
 ## Usage
