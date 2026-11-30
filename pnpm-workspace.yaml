@@ -1,8 +1,7 @@
-# for ncu; pnpm default; pnpm does not need this
-minimumReleaseAge: 1440
 minimumReleaseAgeExcludePrune: true
-minimumReleaseAgeExclude:
-  - '@magicdawn/shared@0.0.2'
 
 allowBuilds:
   unrs-resolver: true
+
+skills:
+  dirs: []
