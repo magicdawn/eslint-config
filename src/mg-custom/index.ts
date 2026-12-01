@@ -130,7 +130,11 @@ export const mgCustomRules = {
 
   disableMorePrefer: {
     'prefer-template': 'off',
+    'e18e/prefer-timer-args': 'off',
+    'e18e/prefer-regex-test': 'off',
+    'e18e/prefer-array-some': 'off',
     'e18e/prefer-static-regex': 'off', // the plugin don't know which is static
+    'e18e/prefer-string-fromcharcode': 'off',
   },
 
   tseslint: {
