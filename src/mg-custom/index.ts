@@ -119,6 +119,7 @@ export const mgCustomRules = {
     'unicorn/prefer-minimal-ternary': 'off',
     'unicorn/no-lonely-if': 'off',
     'unicorn/text-encoding-identifier-case': 'off', // utf8 vs utf-8 都比较常用, so whatever
+    'unicorn/prefer-logical-operator-over-ternary': 'off',
     // #endregion
 
     // #region Baseline: 2023 newly available
